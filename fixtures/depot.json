@@ -1,0 +1,12 @@
+{
+  "geofences": [
+    {
+      "id": "depot",
+      "name": "Fictional depot",
+      "type": "circle",
+      "lat": 40.0,
+      "lon": -75.0,
+      "radius_m": 200
+    }
+  ]
+}

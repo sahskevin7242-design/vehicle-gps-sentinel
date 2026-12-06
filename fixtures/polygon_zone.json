@@ -1,0 +1,15 @@
+{
+  "geofences": [
+    {
+      "id": "yard",
+      "name": "Fictional yard outline",
+      "type": "polygon",
+      "vertices": [
+        [39.99, -75.01],
+        [39.99, -74.99],
+        [40.01, -74.99],
+        [40.01, -75.01]
+      ]
+    }
+  ]
+}

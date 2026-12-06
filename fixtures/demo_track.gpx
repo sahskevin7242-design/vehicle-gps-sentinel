@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gps-sentinel-fixtures"
+     xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Synthetic demo track</name>
+    <desc>Fictional points generated for gps-sentinel. Not a recorded trip.</desc>
+  </metadata>
+  <trk>
+    <name>DEMO-001</name>
+    <trkseg>
+      <trkpt lat="40.0000000" lon="-75.0000000">
+        <time>2026-06-01T14:00:00Z</time>
+        <sat>12</sat>
+        <extensions>
+          <speed_kmh>0</speed_kmh>
+          <ignition>on</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0008993" lon="-75.0000000">
+        <time>2026-06-01T14:01:00Z</time>
+        <sat>12</sat>
+        <extensions>
+          <speed_kmh>20</speed_kmh>
+          <ignition>on</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0031476" lon="-75.0000000">
+        <time>2026-06-01T14:02:00Z</time>
+        <sat>11</sat>
+        <extensions>
+          <speed_kmh>40</speed_kmh>
+          <ignition>on</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0071946" lon="-75.0000000">
+        <time>2026-06-01T14:03:00Z</time>
+        <sat>11</sat>
+        <extensions>
+          <speed_kmh>45</speed_kmh>
+          <ignition>on</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0233824" lon="-75.0000000">
+        <time>2026-06-01T14:04:00Z</time>
+        <sat>10</sat>
+        <extensions>
+          <speed_kmh>110</speed_kmh>
+          <ignition>on</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0953281" lon="-75.0000000">
+        <time>2026-06-01T14:04:05Z</time>
+        <sat>3</sat>
+        <extensions>
+          <speed_kmh>0</speed_kmh>
+          <ignition>on</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0953281" lon="-75.0000000">
+        <time>2026-06-01T14:05:05Z</time>
+        <sat>9</sat>
+        <extensions>
+          <speed_kmh>0</speed_kmh>
+          <ignition>off</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0953281" lon="-74.9996473">
+        <time>2026-06-01T14:06:05Z</time>
+        <sat>9</sat>
+        <extensions>
+          <speed_kmh>0</speed_kmh>
+          <ignition>off</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0953281" lon="-74.9952975">
+        <time>2026-06-01T14:07:05Z</time>
+        <sat>9</sat>
+        <extensions>
+          <speed_kmh>20</speed_kmh>
+          <ignition>off</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0035973" lon="-75.0000000">
+        <time>2026-06-01T14:20:05Z</time>
+        <sat>12</sat>
+        <extensions>
+          <speed_kmh>40</speed_kmh>
+          <ignition>on</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0000000" lon="-75.0000000">
+        <time>2026-06-01T14:22:05Z</time>
+        <sat>12</sat>
+        <extensions>
+          <speed_kmh>15</speed_kmh>
+          <ignition>on</ignition>
+          <vehicle_id>DEMO-001</vehicle_id>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
